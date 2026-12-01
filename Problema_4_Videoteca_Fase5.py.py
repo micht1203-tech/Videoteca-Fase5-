@@ -4,9 +4,9 @@ Problema 4: Videoteca digital
 
 Estudiante: Michel Dayana Rodríguez Sierra
 Curso: Fundamentos de Programación (213022)
-Grupo: [COMPLETAR]
-Programa: [COMPLETAR]
-Tutor(a): [COMPLETAR]
+Grupo: 213022
+Programa: ingeneria eletronica
+Tutor(a): wilson fabian rivera quinones
 
 La función cuenta títulos que cumplen simultáneamente el umbral
 de calificación y el año límite definidos.
